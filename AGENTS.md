@@ -1,6 +1,6 @@
 # cocoex-website — agent context
 
-_Shared rules (Pi + Hermes): `../AGENTS.md` (gh/). Read it if it isn't in your context._
+_Shared rules: `../AGENTS.md` (gh/). Read it if it isn't in your context._
 
 cocoex.xyz — scroll-driven WebGL site for **cocoex**, a transdisciplinary social-impact
 lab (art, community, social impact). Vanilla JS (no frameworks), GSAP ScrollTrigger +
