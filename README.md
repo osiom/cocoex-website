@@ -107,7 +107,7 @@ The cocoex website is a scroll-driven interactive experience built with modern w
 - Passive event listeners + debounced resize (150ms)
 
 ### Typography
-- **Font:** Canela (Bold 700, Regular 400) via Adobe Fonts
+- **Font:** Canela stack, currently rendering Georgia (no external font loaded — see `docs/libraries.md`)
 - **Fallback:** Georgia, serif
 - Responsive type scale (18-48px for H1, 12-22px for H2)
 
@@ -284,7 +284,6 @@ npm dependencies, imported as ES modules and bundled by Vite (no CDN `<script>` 
 
 Loaded via `<link>` in `index.html` (the one remaining external resource):
 
-- [Adobe Fonts (Typekit)](https://fonts.adobe.com/) - Canela font family (kit ID `afs8ors`)
 
 ## Testing
 

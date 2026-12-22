@@ -17,7 +17,7 @@ Ground-truth context for any Claude session working on this codebase. Read this 
 |---|---|---|
 | Always | `docs/technical-spec.md` | Architecture decisions, scroll timing, WebGL rationale |
 | Layout work | `docs/responsive-design.md` | Fluid typography strategy, orbit ellipse, breakpoint philosophy |
-| Dependencies | `docs/libraries.md` | GSAP + Lenis, Typekit, project-specific patterns |
+| Dependencies | `docs/libraries.md` | GSAP + Lenis, fonts, project-specific patterns |
 
 ---
 
@@ -32,7 +32,8 @@ Ground-truth context for any Claude session working on this codebase. Read this 
 - `cocoex` — always lowercase in copy. `CoCoEX` is a graphic asset only, never typed.
 - Tone: precise, poetic. Never: "DAO", "blockchain", "on-chain", "innovative", "transformative", "impactful", "leveraging".
 - Reference world: independent publishing, art institutions, artist studios.
-- Font: Canela (bold 700 + regular 400) via Adobe Typekit ID `afs8ors`. Fallback: Georgia, serif.
+- Font: `var(--font-canela)` = `'canela', Georgia, serif` — no font is loaded (the Adobe kit is gone and was removed for GDPR), so Georgia renders. See `libraries.md`.
+- Legal pages: `impressum.html` (§ 5 DDG) + `datenschutz.html` (GDPR), shared `src/styles/legal.css`, built as extra Vite inputs. Keep the site third-party-free on load or update the privacy page.
 - Logo system: three hand-drawn logos (cocoex symbol, Comet Collab, Muse constellation). Never simplify or substitute geometry.
 
 ---
@@ -463,7 +464,7 @@ Pre-push checklist:
 |---|---|
 | `docs/technical-spec.md` | Why: scroll budget rationale, single-RAF master loop, factory shader, Lenis integration, DPR cap |
 | `docs/responsive-design.md` | Why: clamp-first strategy, adaptive orbit ellipse, mobile touch + scroll coexistence |
-| `docs/libraries.md` | GSAP + Lenis, Typekit kit ID, project-specific WebGL patterns |
+| `docs/libraries.md` | GSAP + Lenis, fonts, project-specific WebGL patterns |
 
 For *what* the code does, read `index.html`, the ES modules under `src/`, and the stylesheets under `src/styles/*.css` directly. Those files are the reference.
 

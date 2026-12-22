@@ -1,0 +1,25 @@
+/* Shared styles for the standalone legal pages (impressum.html, datenschutz.html). */
+:root { --font-canela: 'canela', Georgia, serif; }
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; background: #000; color: rgba(255, 255, 255, 0.85); }
+body {
+  font-family: var(--font-canela);
+  font-size: clamp(16px, 1.3vw, 19px);
+  line-height: 1.6;
+  padding: clamp(2rem, 6vw, 5rem) clamp(1.25rem, 5vw, 3rem);
+}
+main { max-width: 40rem; margin: 0 auto; }
+.back {
+  display: inline-flex; align-items: center; min-height: 44px;
+  color: rgba(255, 255, 255, 0.6); text-decoration: none; font-size: 0.9em;
+}
+.back:hover { color: #fff; }
+a { color: #fff; text-underline-offset: 0.2em; }
+a:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.logo { display: block; width: clamp(96px, 12vw, 128px); height: auto; margin: 1.5rem 0 2.5rem; }
+h1 { font-size: clamp(28px, 3vw, 44px); font-weight: 700; color: #fff; margin: 0 0 0.25rem; }
+.sub { margin: 0 0 2.5rem; color: rgba(255, 255, 255, 0.55); }
+h2 { font-size: 1em; font-weight: 700; color: #fff; margin: 2rem 0 0.4rem; }
+p { margin: 0 0 0.75rem; }
+.small { font-size: 0.85em; color: rgba(255, 255, 255, 0.55); }
+.footnote { margin-top: 3rem; }

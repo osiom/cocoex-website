@@ -75,9 +75,13 @@ ScrollTrigger.defaults({ scroller: document.body });
 - After the debounced (150ms) resize in `src/main.js`, having re-injected heights and resized surfaces.
 - Once at the end of `boot()` so triggers measure correctly after fonts/layout settle.
 
-## Adobe Fonts (Canela)
+## Font (Canela → Georgia)
 
-Kit ID: `afs8ors`. Weights loaded: 400, 700. Still loaded via `<link>` in `index.html` `<head>` (preconnected) — this is the one remaining external `<link>`.
+**No external font is loaded.** The Adobe Fonts kit `afs8ors` was gone (404 on CSS + JS as of
+2026-12), so the site already rendered in the Georgia fallback; the `<link>`s were removed so no
+visitor IP goes to Adobe (GDPR — see `datenschutz.html`, which states the page loads nothing from
+third parties). To bring Canela back, buy a Commercial Type **web licence** and self-host the
+WOFF2 files (Adobe Fonts can't be self-hosted) — and keep it first-party.
 
 ```css
 --font-canela: 'canela', Georgia, serif;
