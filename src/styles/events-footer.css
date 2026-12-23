@@ -192,6 +192,10 @@
    socials sit close ABOVE the wordmark (3-col grid; mission and legal span both rows). */
 @media screen and (min-width: 1024px) {
   .site-footer {
+    /* The parent (#white-section) is a centred flex column, which shrank this grid to its
+       content width, so "hug the edge" only reached the middle of the page. Stretch it to
+       the full width: mission far left, socials + wordmark centred, legal far right. */
+    align-self: stretch;
     display: grid;
     grid-template-columns: 1fr auto 1fr;
     grid-template-rows: auto auto;
@@ -238,7 +242,8 @@
     text-align: right;
     margin: 0;
     padding-bottom: 0;
-    max-width: 24ch;
+    /* No width cap: the markup's <br>s set the lines (e.V. · Berlin / association /
+       register entry / legal links). A 24ch cap broke them into ragged extra lines. */
     font-size: clamp(10px, 0.95vw, 13px);
   }
 }
