@@ -226,7 +226,7 @@
     grid-column: 1;
     grid-row: 1 / 3;
     justify-self: start; /* hug the LEFT edge */
-    text-align: left;
+    text-align: center; /* block hugs the left edge, lines centred within it */
     margin: 0;
     max-width: 24ch;
     font-size: clamp(10px, 0.95vw, 13px);
