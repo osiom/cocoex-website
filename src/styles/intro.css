@@ -2,7 +2,7 @@
    Height comes from the timeline (--intro-h) — never hardcode vh here. */
 
 .intro-spacer {
-  height: var(--intro-h);
+  height: var(--intro-h, 100vh); /* fallback until JS sets it, or Muse flashes at the top */
   position: relative;
 }
 
