@@ -64,7 +64,7 @@
      loop would jump. With max-content the track is its true content width, so -50% is
      exactly one duplicated set → seamless. */
   width: max-content;
-  animation: partnership-scroll 30s linear infinite;
+  animation: partnership-scroll 27s linear infinite;
   will-change: transform;
 }
 
@@ -94,7 +94,7 @@
 .partnership-logo {
   height: clamp(48px, 7vh, 68px);
   width: auto;
-  /* Cap width so very wide logos (Lukso 5.4:1, Peng 3.2:1) don't dominate. With a
+  /* Cap width so very wide logos (e.g. Peng 3.2:1) don't dominate. With a
      fixed height + object-fit:contain, the capped ones letterbox and keep their ratio
      like the others. An absolute clamp (not the global `img { max-width:100% }`, which
      collapsed to 0 inside the shrink-to-fit flex anchors). */

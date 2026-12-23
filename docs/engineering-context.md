@@ -176,7 +176,7 @@ The toggle is wired by `Toggle.init()` attaching `click` listeners to `#tab-star
 
 `.events-page-wrapper` → `.partnership-section` only. A framing line (`.partnership-intro`, "Those who have hosted us, supported the work, and made the impact possible.") sits under the `.partnership-title`; the wrapper has extra top padding so the title isn't tight to the section edge.
 
-**Partnership marquee:** `initEvents` builds a `.partnership-track`, fills it with the `PARTNERS` array from `data.js` (10 `{ name, src, url }` logos → each an `<a><img>` with `name` as alt/aria), and **duplicates the set once** for a seamless CSS marquee loop. Each `<a>` is a real `target="_blank"` link when the partner has a `url`, else a non-clickable wrapper (no href) — fill in the `url`s in `data.js` to make logos clickable. Seamless loop requires BOTH: `.partnership-track { width: max-content }` (so `translateX(-50%)` is 50% of the *content*, not the parent width — the bug that made it jump) AND per-item `margin-right` rather than container `gap` (so each item's trailing margin makes the seam align; `gap` is off by half a gap). Logos are capped via `max-width` + `object-fit: contain` so wide marks (Lukso/Peng) don't dominate. The `.events-page-wrapper` is **transparent** so the fixed unified starfield (now gated to `events` too) shows behind the strip; `.partnership-slideshow` lays a `rgba(0,0,0,0.5)` veil (stars still read) and fades its left/right edges with a horizontal `mask-image` linear-gradient so the strip eases in/out instead of a flat cut.
+**Partnership marquee:** `initEvents` builds a `.partnership-track`, fills it with the `PARTNERS` array from `data.js` (9 `{ name, src, url }` logos; LUKSO removed 2026-12-07 → each an `<a><img>` with `name` as alt/aria), and **duplicates the set once** for a seamless CSS marquee loop. Each `<a>` is a real `target="_blank"` link when the partner has a `url`, else a non-clickable wrapper (no href) — fill in the `url`s in `data.js` to make logos clickable. Seamless loop requires BOTH: `.partnership-track { width: max-content }` (so `translateX(-50%)` is 50% of the *content*, not the parent width — the bug that made it jump) AND per-item `margin-right` rather than container `gap` (so each item's trailing margin makes the seam align; `gap` is off by half a gap). Logos are capped via `max-width` + `object-fit: contain` so wide marks (e.g. Peng) don't dominate. The `.events-page-wrapper` is **transparent** so the fixed unified starfield (now gated to `events` too) shows behind the strip; `.partnership-slideshow` lays a `rgba(0,0,0,0.5)` veil (stars still read) and fades its left/right edges with a horizontal `mask-image` linear-gradient so the strip eases in/out instead of a flat cut.
 
 ---
 
@@ -362,10 +362,10 @@ public/assets/images/
 │   ├── comet-collabs-logo.png · comet-collabs-logo-white.png
 │   └── process-one.png … process-five.png
 └── partnerships/
-    └── C.Volpi.png · CdTortona.png · Lukso.png · Peng.png · RJB.png · SFT.png · SIRX.png · TN.png · "Vinili e vinelli.png" · WR.png   (10 named logos)
+    └── C.Volpi.png · CdTortona.png · Peng.png · RJB.png · SFT.png · SIRX.png · TN.png · "Vinili e vinelli.png" · WR.png   (9 named logos)
 ```
 
-`src/data.js` `PARTNERS` lists these 10 by `{ name, src, url }` (src URL-encoded for the file with a space; `url` optional → clickable link); `initEvents` renders them into the marquee with `name` as alt/aria text.
+`src/data.js` `PARTNERS` lists these 9 by `{ name, src, url }` (src URL-encoded for the file with a space; `url` optional → clickable link); `initEvents` renders them into the marquee with `name` as alt/aria text.
 
 ---
 

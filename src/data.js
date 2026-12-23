@@ -58,7 +58,6 @@ export const MUSES = [
 export const PARTNERS = [
   { name: 'C. Volpi',         file: 'C.Volpi.png',         url: 'https://www.cantinevolpi.it' },
   { name: 'CdTortona',        file: 'CdTortona.png',       url: 'https://www.comune.tortona.al.it' },
-  { name: 'Lukso',            file: 'Lukso.png',           url: 'https://lukso.network' },
   { name: 'Peng',             file: 'Peng.png',            url: 'https://www.peng-drink.de/en-US' },
   { name: 'RJB',              file: 'RJB.png',             url: 'https://jungk-bibliothek.org' },
   { name: 'SFT',              file: 'SFT.png',             url: 'https://www.facebook.com/slowfoodterrederthona/' },
